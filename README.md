@@ -1,7 +1,7 @@
 # Online-Examination-System
 
-# Name: INDHUJA.K
-# Reg No: 212225040133
+# Name: VINUTHAA NN
+# Reg No: 212224040362
 
 
 # AIM:
